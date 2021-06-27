@@ -8,3 +8,5 @@ Compare car prices on different websites in different countries
 Normalize all tabular data
 <br><br>
 Develop a model that would return price range, or even a probability distribution
+<br><br>
+Predict image by all other data
